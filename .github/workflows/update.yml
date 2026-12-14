@@ -7,7 +7,7 @@ on:
     # Hourly, but off the top of the hour: GitHub heavily delays/drops scheduled
     # runs queued at minute 0 (peak contention). This is still best-effort — GitHub
     # does not guarantee on-time scheduled runs — but far more reliable than "0".
-    - cron: "23 * * * *"
+    - cron: "47 3 * * *"
   workflow_dispatch:
 
 permissions:
